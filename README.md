@@ -147,54 +147,117 @@ EXIT/
 
 ## Development Roadmap
 
-### Sprint 0 — Project Setup ✅
+## ✅ Sprint 0 — Project Setup
 
 - [x] Create Godot project
-- [x] Organize project structure
-- [x] Configure Git
+- [x] Organize folders
+- [x] Initialize Git
 - [x] Create GitHub repository
-- [x] Connect local project to GitHub
+- [x] Connect local repository
 
-### Sprint 1 — Core Systems
+---
+
+# Sprint 1 — Gameplay Foundation
+
+The objective of Sprint 1 is to build a fully playable prototype before creating menus or polishing the game.
+
+### Player
+
+- [ ] Player Scene
+- [ ] Character Controller
+- [ ] Walking
+- [ ] Jumping
+- [ ] Gravity
+- [ ] Collision Detection
+
+### Camera
+
+- [ ] Camera Follow
+- [ ] Camera Limits
+- [ ] Smooth Movement
+
+### Animation
+
+- [ ] Idle
+- [ ] Walk
+- [ ] Jump
+- [ ] Fall
+
+### Gameplay Systems
+
+- [ ] Spawn System
+- [ ] Death
+- [ ] Respawn
+- [ ] Scene Management
+
+---
+
+# Sprint 2 — Level 1
+
+Create the first complete playable level.
+
+- [ ] TileMap
+- [ ] Background
+- [ ] Platforms
+- [ ] Hazards
+- [ ] Moving Platforms
+- [ ] Switches
+- [ ] Exit Door
+- [ ] Level Completion
+
+---
+
+# Sprint 3 — User Interface
+
+Create every interface the player interacts with.
 
 - [ ] Main Menu
 - [ ] Character Selection
-- [ ] Scene Management
-- [ ] Settings Menu
-- [ ] Credits Screen
-
-### Sprint 2 — Player
-
-- [ ] Character movement
-- [ ] Jumping
-- [ ] Camera system
-- [ ] Collision detection
-- [ ] Animations
-
-### Sprint 3 — First Level
-
-- [ ] Build Level 1
-- [ ] Traps
-- [ ] Moving platforms
-- [ ] Switches
-- [ ] Exit Door
-
-### Sprint 4 — Mystery Chamber
-
-- [ ] Puzzle interface
-- [ ] Puzzle logic
-- [ ] Door unlocking
-- [ ] Level transition
-
-### Sprint 5 — Polish
-
-- [ ] Sound effects
-- [ ] Music
-- [ ] Visual effects
-- [ ] Save system
-- [ ] UI improvements
+- [ ] Pause Menu
+- [ ] Settings
+- [ ] Credits
+- [ ] HUD
 
 ---
+
+# Sprint 4 — Mystery Chamber
+
+Build the signature feature of EXIT!
+
+- [ ] Puzzle Framework
+- [ ] Puzzle Interface
+- [ ] Door Unlocking
+- [ ] Puzzle Feedback
+- [ ] Level Transition
+
+---
+
+# Sprint 5 — Game Systems
+
+Implement reusable systems used across the entire game.
+
+- [ ] Save System
+- [ ] Audio Manager
+- [ ] Game Manager
+- [ ] Settings Manager
+- [ ] Scene Manager
+
+---
+
+# Sprint 6 — Polish
+
+Prepare the game for release.
+
+- [ ] Sound Effects
+- [ ] Music
+- [ ] Particle Effects
+- [ ] Lighting
+- [ ] Screen Transitions
+- [ ] Optimization
+- [ ] Bug Fixes
+
+---
+
 
 ## Learning Objectives
 
