@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://b5ienj74nftr2"]
 
-[ext_resource type="PackedScene" uid="uid://b8dspuvteqs5i" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://b8dspuvteqs5i" path="res://scenes/characters/player.tscn" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://4ksxgprfmfhl" path="res://assets/sprites/world_tileset.png" id="2_yqjtg"]
-[ext_resource type="PackedScene" uid="uid://cxrw4qy30ecrb" path="res://scenes/platform.tscn" id="3_lnu2h"]
-[ext_resource type="PackedScene" uid="uid://8eg5m7rnkfhe" path="res://scenes/platform2.tscn" id="4_lbhrr"]
-[ext_resource type="PackedScene" uid="uid://c1vcndrk7edq7" path="res://scenes/coin.tscn" id="5_iywne"]
+[ext_resource type="PackedScene" uid="uid://cxrw4qy30ecrb" path="res://scenes/levels/platform.tscn" id="3_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://8eg5m7rnkfhe" path="res://scenes/levels/platform2.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://c1vcndrk7edq7" path="res://scenes/levels/coin.tscn" id="5_iywne"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("2_yqjtg")
@@ -212,7 +212,7 @@ _data = {
 }
 
 [sub_resource type="Animation" id="Animation_u5sy4"]
-length = 0.001
+length = 4.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -237,10 +237,10 @@ tracks/0/path = NodePath(".:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.2, 3.7666667, 3.9448462),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0.2, 3.66),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(466, 106), Vector2(717, 106), Vector2(736, 107)]
+"values": [Vector2(466, 106), Vector2(739, 106)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_0tnpc"]
@@ -288,7 +288,7 @@ position = Vector2(253, -73)
 position = Vector2(304, -89)
 
 [node name="coin3" parent="." unique_id=210154101 instance=ExtResource("5_iywne")]
-position = Vector2(356, -103)
+position = Vector2(566, 58)
 
 [node name="coin4" parent="." unique_id=788802087 instance=ExtResource("5_iywne")]
 position = Vector2(143, -39)
