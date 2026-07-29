@@ -1,0 +1,101 @@
+# Sprint 1 — Gameplay Foundation
+
+**Status:** 🟡 In Progress
+
+---
+
+# Objective
+
+Build the first playable prototype of EXIT! by implementing the core gameplay systems before creating menus or additional game content.
+
+By the end of this sprint, the player should be able to move through a level with a working camera, physics, and basic gameplay mechanics.
+
+---
+
+# Goals
+
+## Project Setup
+
+- [x] Update README
+- [x] Organize project structure
+- [x] Create project documentation
+
+## Game Architecture
+
+- [ ] Create Main scene
+- [ ] Create Game scene
+- [ ] Create Level 1 scene
+- [ ] Create reusable Player scene
+
+## Player
+
+- [ ] Player movement
+- [ ] Jumping
+- [ ] Gravity
+- [ ] Collision detection
+
+## Camera
+
+- [ ] Camera follow
+- [ ] Camera limits
+
+## Animation
+
+- [ ] Idle animation
+- [ ] Walk animation
+- [ ] Jump animation
+- [ ] Fall animation
+
+## Gameplay Systems
+
+- [ ] Spawn system
+- [ ] Death system
+- [ ] Respawn system
+
+---
+
+# Progress Log
+
+## Session 1
+
+### Completed
+
+- Updated README
+- Organized project folders
+- Created project documentation
+- Planned Sprint 1
+
+### Notes
+
+The project roadmap was reorganized to prioritize gameplay before menus. This approach allows us to build a playable prototype earlier while establishing a solid technical foundation for the rest of the project.
+
+---
+
+# Challenges
+
+None.
+
+---
+
+# Ideas for Future Improvements
+
+- Coyote Time
+- Jump Buffering
+- Wall Jump
+- Character abilities
+
+---
+
+# End of Sprint Review
+
+## Completed
+
+-
+
+## Lessons Learned
+
+-
+
+## Next Sprint
+
+Build the first complete level and begin implementing the Mystery Chamber system.
