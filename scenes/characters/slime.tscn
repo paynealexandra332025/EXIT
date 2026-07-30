@@ -41,7 +41,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l2iix"]
-size = Vector2(10, 13)
+size = Vector2(12, 13)
 
 [node name="slime" type="Node2D" unique_id=641538980]
 script = ExtResource("1_boxg1")
@@ -50,7 +50,7 @@ script = ExtResource("1_boxg1")
 position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_l2iix")
 autoplay = "default"
-frame_progress = 0.58960736
+frame_progress = 0.9759129
 
 [node name="killzone" parent="." unique_id=482581267 instance=ExtResource("2_boxg1")]
 position = Vector2(0, -13)
@@ -62,9 +62,9 @@ shape = SubResource("RectangleShape2D_l2iix")
 [node name="RayCastRight" type="RayCast2D" parent="." unique_id=264593727]
 position = Vector2(0, -7)
 rotation = -1.5707964
-target_position = Vector2(-4.7683716e-07, 9)
+target_position = Vector2(-4.7683716e-07, 7.9999995)
 
 [node name="RayCastLeft" type="RayCast2D" parent="." unique_id=1976450069]
 position = Vector2(0, -7)
 rotation = 1.5707964
-target_position = Vector2(4.7683716e-07, 9)
+target_position = Vector2(4.7683716e-07, 7.9999995)
