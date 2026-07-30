@@ -22,35 +22,35 @@ By the end of this sprint, the player should be able to move through a level wit
 
 ## Game Architecture
 
-- [ ] Create Main scene
-- [ ] Create Game scene
-- [ ] Create Level 1 scene
-- [ ] Create reusable Player scene
+- [x] Create Main scene
+- [x] Create Game scene
+- [x] Create Level 1 scene
+- [x] Create reusable Player scene
 
 ## Player
 
-- [ ] Player movement
-- [ ] Jumping
-- [ ] Gravity
-- [ ] Collision detection
+- [x] Player movement
+- [x] Jumping
+- [x] Gravity
+- [x] Collision detection
 
 ## Camera
 
-- [ ] Camera follow
-- [ ] Camera limits
+- [x] Camera follow
+- [x] Camera limits
 
 ## Animation
 
-- [ ] Idle animation
+- [x] Idle animation
 - [ ] Walk animation
 - [ ] Jump animation
 - [ ] Fall animation
 
 ## Gameplay Systems
 
-- [ ] Spawn system
-- [ ] Death system
-- [ ] Respawn system
+- [x] Spawn system
+- [x] Death system
+- [x] Respawn system
 
 ---
 
