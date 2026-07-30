@@ -42,9 +42,9 @@ By the end of this sprint, the player should be able to move through a level wit
 ## Animation
 
 - [x] Idle animation
-- [ ] Walk animation
-- [ ] Jump animation
-- [ ] Fall animation
+- [x] Walk animation
+- [x] Jump animation
+- [x] Fall animation
 
 ## Gameplay Systems
 
@@ -72,8 +72,13 @@ The project roadmap was reorganized to prioritize gameplay before menus. This ap
 ---
 
 # Challenges
-
-None.
+-Debugging TileMap seams caused by an incorrect tile size.
+-Understanding collision layers and masks.
+-Making the slime detect walls without treating the player as a wall.
+-Organizing project files into a clean folder structure.
+-Learning Godot's animation workflow.
+-Debugging player death and scene reload behavior.
+-Keeping the project organized while adding new features.
 
 ---
 
@@ -90,11 +95,31 @@ None.
 
 ## Completed
 
--
+-Set up the Godot project and Git repository.
+-Created the project folder structure.
+-Designed the first playable level using TileMaps.
+-Implemented player movement.
+-Added jumping mechanics.
+-Configured the camera to follow the player.
+-Added collectible coins.
+-Implemented a kill zone that restarts the level after death.
+-Created a patrolling slime enemy.
+-Added collision detection between the player and enemies.
+-Implemented player animations (idle, walk, jump, and fall).
+-Fixed TileMap rendering issues caused by incorrect tile sizing.
+-Organized project files and committed progress using Git.
 
 ## Lessons Learned
 
--
+-Lessons Learned
+-Learned the basics of the Godot editor and scene system.
+-Better understood the difference between Nodes, Scenes, and Scripts.
+-Learned how collision layers and collision masks work.
+-Learned how CharacterBody2D movement works with move_and_slide().
+-Learned how signals simplify interactions between objects.
+-Improved understanding of Git by making feature-based commits.
+-Learned the importance of testing small features before moving on.
+-Realized that small configuration mistakes (such as tile size or collision settings) can cause major bugs.
 
 ## Next Sprint
 
